@@ -1459,6 +1459,14 @@
     "featured": false
   },
   {
+    "name": "Collective AI Tools",
+    "url": "https://collectiveai.tools",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "description": "Open-source index of AI tools and MCP servers with pricing, API, and free-tier details for comparing options quickly online.",
+    "featured": false
+  },
+  {
     "category": "Writing Tools",
     "description": "Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account.",
     "featured": false,
